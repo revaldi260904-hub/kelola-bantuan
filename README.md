@@ -1,5 +1,11 @@
 # Sistem Kelola Bantuan Berbasis SDG 1 & SDG 9
 
+## Identitas
+- Nama: Revaldi syahmaliah
+- Kelas: X RPL
+- Mata pelajaran: PBO
+- Project: Sistem kelola bantuan
+
 ## 01. Masalah dan poin SDG
 Masalah: Penyaluran bantuan sosial (bantuan langsung) kepada warga yang kurang termata, yang menyebabkan data bantuan tidak tercatat dengan rapi dan sulit ditelusuri keberlangsungan penerimanya.
 
