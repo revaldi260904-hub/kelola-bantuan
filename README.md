@@ -44,4 +44,4 @@ Poin SDG yang ditangkatkan:
 2. **List of dictionary dengan field status**: Setiap data disimpan sebagai dictionary yang memiliki kunci `status`, sehingga rekap per status bisa dilakukan dengan loop dan dictionary tanpa harus mengubah struktur data.
 
 ## 06. Link Video Presentasi
-https://drive.google.com/ (ganti dengan link video upload Anda)
+https://drive.google.com/file/d/1HP7LmPQnAfLSydhyKRw7YoWhScE8G1BK/view?usp=sharing
